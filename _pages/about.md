@@ -24,6 +24,7 @@ His current interests mainly focus on:
 - **Deep learning**: it uses deep learning for clustering and classification tasks.
 
 # 🔥 News
+- \[**Service**\]: I have been invited to be a Area Chair for the ACMMM 2027! 🎉
 - [**Publications**]: One paper was accepted by the International Conference on Learning Representations (ICLR 2027)! Congrats to Yajie and coauthors! 🎉
 - [**Publications**]: One paper was accepted by the AAAI Conference on Artificial Intelligence (AAAI 2027)! Congrats to Yinghui and coauthors! 🎉
 - \[**Service**\]: I have been invited to be a Area Chair for the IJCNN 2027! 🎉
