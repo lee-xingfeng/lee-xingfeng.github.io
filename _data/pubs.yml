@@ -1,4 +1,30 @@
 # ---------- 2026 ----------
+- year: 2027
+  public: true
+  authors: >-
+    Yajie Yin, Honglin Yuan, Yufeng Chen, Yuan Sun, **Xingfeng Li**, Zhenwen Ren
+  title: >-
+    Coupling Error Exploration for Incomplete Multi-View Missing Multi-Label Classification
+  venue: "International Conference on Learning Representations (ICLR 2027)"
+  links:
+    pdf: 
+    arxiv:
+    doi:
+    code:
+
+- year: 2027
+  public: true
+  authors: >-
+    Yinghui Sun, Min Ouyang, Tianmeng Wang, **Xingfeng Li**, Yuan Sun, Quansen Sun
+  title: >-
+    Masked Correlation Modeling with Feature Disentanglement Rectifier for Multi-View Representation Learning
+  venue: "AAAI Conference on Artificial Intelligence (AAAI 2027) (CCF-A类)"
+  links:
+    pdf: 
+    arxiv:
+    doi:
+    code:
+    
 - year: 2026
   public: true
   authors: >-
