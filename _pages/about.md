@@ -179,6 +179,7 @@ CCF-A
 # 🙋 Services
 - Conferences:
   - Area Chiar:
+    - ACMMM 2027
     - IJCNN 2027
   - Reviewer:  
     - AAAI 2026, ICLR 2026, CVPR 2026, ECCV2026, ICML2026
