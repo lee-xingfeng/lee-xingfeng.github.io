@@ -13,7 +13,7 @@
     code:
 
 - year: 2027
-  public: true
+  public: false
   authors: >-
     Yinghui Sun, Min Ouyang, Tianmeng Wang, **Xingfeng Li#**, Yuan Sun, Quansen Sun
   title: >-
@@ -65,7 +65,7 @@
     code:
     
 - year: 2026
-  public: true
+  public: false
   authors: >-
     Shen Ouyang, Honglin Yuan, Dongliang Wang, Yuan Sun, Zhenwen Ren, **Xingfeng Li#**
   title: >-
@@ -78,7 +78,7 @@
     code:
 
 - year: 2026
-  public: true
+  public: false
   authors: >-
     Hao Pan, **Xingfeng Li#**, Yanan Li, Yufeng Chen, Honglin Yuan, Zhenwen Ren
   title: >-
@@ -91,7 +91,7 @@
     code:
 
 - year: 2026
-  public: true
+  public: false
   authors: >-
     **Xingfeng Li**, Jiawei Peng, Zhongwen Wang, Yuan Sun, Yuying Zhu, Fei Zhou, Zhenwen Ren
   title: >-
@@ -144,7 +144,7 @@
 
 # ---------- 2025 ----------
 - year: 2025
-  public: true
+  public: false
   authors: >-
     Junyu Chen, Jiawei Peng, Yuan Sun, Jian Dai, **Xingfeng Li#**, Zhenwen Ren
   title: >-
@@ -170,7 +170,7 @@
     code:
 
 - year: 2025
-  public: true
+  public: false
   authors: >-
     Deyin Zhuang, Jian Dai, **Xingfeng Li**, Xi Wu, Yuan Sun, Zhenwen Ren
   title: >-
@@ -183,7 +183,7 @@
     code:
 
 - year: 2025
-  public: true
+  public: false
   authors: >-
     **Xingfeng Li**, Yuan Sun, Xuedong Li, Zhenwen Ren
   title: >-
@@ -196,7 +196,7 @@
     code:
 
 - year: 2025
-  public: true
+  public: false
   authors: >-
     Shilin Xu, Yuan Sun, **Xingfeng Li**, Siyuan Duan, Zhenwen Ren, Zheng Liu, Dezhong Peng
   title: >-
@@ -209,7 +209,7 @@
     code: "https://github.com/sstaree/NLC"
 
 - year: 2025
-  public: true
+  public: false
   authors: >-
     Zhongwen Wang, **Xingfeng Li#**, Yinghui Sun, Quansen Sun, Yuan Sun, Han Ling, Jian Dai, Zhenwen Ren
   title: >-
@@ -223,7 +223,7 @@
 
 # ---------- 2024 ----------
 - year: 2024
-  public: true
+  public: false
   authors: >-
     **Xingfeng Li**, Yuangang Pan, Yuan Sun, Yinghui Sun, Quansen Sun, Zhenwen Ren, Ivor W. Tsang
   title: >-
@@ -235,13 +235,13 @@
     doi:
     code:
 
-- year: 2024
+- year: 2025
   public: true
   authors: >-
     **Xingfeng Li**, Yuangang Pan, Yuan Sun, Quansen Sun, Yinghui Sun, Ivor W. Tsang, Zhenwen Ren
   title: >-
     Incomplete Multi-view Clustering with Paired and Balanced Dynamic Anchor Learning
-  venue: "IEEE Transactions on Multimedia 2024 (中科院一区)"
+  venue: "IEEE Transactions on Multimedia 2025 (中科院一区)"
   links:
     pdf: "https://ieeexplore.ieee.org/document/10812848"
     arxiv:
@@ -249,7 +249,7 @@
     code: "https://github.com/lee-xingfeng/PBDAL"
 
 - year: 2024
-  public: true
+  public: false
   authors: >-
     Yinghui Sun, **Xingfeng Li#**, Sun Quansen, Min-Ling Zhang, Zhenwen Ren
   title: >-
@@ -262,7 +262,7 @@
     code: "https://github.com/lee-xingfeng/IWTSN"
 
 - year: 2024
-  public: true
+  public: false
   authors: >-
     Honglin Yuan, Shiyun Lai, **Xingfeng Li**, Jian Dai, Yuan Sun, Zhenwen Ren
   title: >-
@@ -275,7 +275,7 @@
     code: "https://github.com/hl-yuan/RPCIC"
 
 - year: 2024
-  public: true
+  public: false
   authors: >-
     **Xingfeng Li**, Yuangang Pan, Yinghui Sun, Quansen Sun, Ivor W. Tsang, Zhenwen Ren
   title: >-
@@ -302,7 +302,7 @@
 
 # ---------- 2023 ----------
 - year: 2023
-  public: true
+  public: false
   authors: >-
     **Xingfeng Li**, Yinghui Sun, Quansen Sun, Jia Dai, Zhenwen Ren
   title: >-
@@ -315,7 +315,7 @@
     code:
 
 - year: 2023
-  public: true
+  public: false
   authors: >-
     **Xingfeng Li**, Yinghui Sun, Quansen Sun, Zhenwen Ren, Yuan Sun
   title: >-
@@ -328,7 +328,7 @@
     code:
 
 - year: 2023
-  public: true
+  public: false
   authors: >-
     **Xingfeng Li**, Zhenwen Ren, Quansen Sun, Zhi Xu
   title: >-
@@ -368,7 +368,7 @@
     code:
 
 - year: 2022
-  public: true
+  public: false
   authors: >-
     Jiali You, Zhenwen Ren, Quansen Sun, Yuan Sun, **Xingfeng Li**
   title: >-
@@ -381,7 +381,7 @@
     code:
 
 - year: 2022
-  public: true
+  public: false
   authors: >-
     **Xingfeng Li**, Quansen Sun, Zhenwen Ren, Yinghui Sun
   title: >-
@@ -394,7 +394,7 @@
     code:
 
 - year: 2022
-  public: true
+  public: false
   authors: >-
     **Xingfeng Li**, Yinghui Sun, Zhenwen Ren, Quansen Sun
   title: >-
@@ -409,7 +409,7 @@
 
 # ---------- Before 2021 ----------
 - year: 2020
-  public: true
+  public: false
   authors: >-
     Zhenwen Ren, **Xingfeng Li**, Mithun Mukherjee, Yuqing Huang, Quansen Sun, Zhen Huang, Liwan Chen
   title: >-
@@ -422,7 +422,7 @@
     code:
 
 - year: 2020
-  public: true
+  public: false
   authors: >-
     **Xingfeng Li**, Zhenwen Ren, Haoyun Lei, Yuqing Huang, Quansen Sun, Liwan Chen
   title: >-
@@ -435,7 +435,7 @@
     code:
 
 - year: 2020
-  public: true
+  public: false
   authors: >-
     Haoran Li, Zhenwen Ren, Mithun Mukherjee, Yuqing Huang, Quansen Sun, **Xingfeng Li**, Liwan Chen
   title: >-
