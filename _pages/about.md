@@ -24,34 +24,66 @@ His current interests mainly focus on:
 - **Deep learning**: it uses deep learning for clustering and classification tasks.
 
 # 🔥 News
-- \[**Service**\]: I have been invited to be a Area Chair for the ACMMM 2027! 🎉
+
+- \[**Service**\]: I have been invited to serve as an Area Chair for ACM MM 2027! 🎉
+
 - \[**Publications**\]: One paper was accepted by the International Conference on Learning Representations (ICLR 2027)! Congrats to Yajie and coauthors! 🎉
-<!-- - \[**Publications**\]: One paper was accepted by the AAAI Conference on Artificial Intelligence (AAAI 2027)! Congrats to Yinghui and coauthors! 🎉 -->
-- \[**Service**\]: I have been invited to be a Area Chair for the IJCNN 2027! 🎉
+
+<!--
+- \[**Publications**\]: One paper was accepted by the AAAI Conference on Artificial Intelligence (AAAI 2027)! Congrats to Yinghui and coauthors! 🎉
+-->
+
+- \[**Service**\]: I have been invited to serve as an Area Chair for IJCNN 2027! 🎉
+
 - \[**Publications**\]: Jun. 26, 2026, one paper was accepted by IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)! Congrats to Honglin and coauthors! 🎉
-- \[**Publications**\]: May. 1, 2026, one paper was accepted by The International Conference on Machine Learning 2026! Congrats to Hao and coauthors! 🎉
-<!-- - \[**Publications**\]: Apr. 16, 2026, one paper was accepted by Neural Networks! 🎉
+
+- \[**Publications**\]: May 1, 2026, one paper was accepted by the International Conference on Machine Learning (ICML 2026)! Congrats to Hao and coauthors! 🎉
+
+<!--
+- \[**Publications**\]: Apr. 16, 2026, one paper was accepted by Neural Networks! 🎉
 - \[**Publications**\]: Mar. 20, 2026, one paper was accepted by Pattern Recognition! Congrats to Shen and coauthors! 🎉
-- \[**Publications**\]: Mar. 12, 2026, one paper was accepted by Pattern Recognition! Congrats to Hao and coauthors! 🎉 -->
-- \[**Publications**\]: Feb. 21, 2026, one paper was accepted by IEEE / CVF Computer Vision and Pattern Recognition Conference (CVPR 2026)! 🎉
-<!-- - \[**Publications**\]: Nov. 9, 2025, one paper was accepted by Neurocomputing 2026! Congrats to Xinyue and coauthors! 🎉 -->
+- \[**Publications**\]: Mar. 12, 2026, one paper was accepted by Pattern Recognition! Congrats to Hao and coauthors! 🎉
+-->
+
+- \[**Publications**\]: Feb. 21, 2026, one paper was accepted by the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026)! 🎉
+
+<!--
+- \[**Publications**\]: Nov. 9, 2025, one paper was accepted by Neurocomputing 2026! Congrats to Xinyue and coauthors! 🎉
+-->
+
 - \[**Publications**\]: Nov. 8, 2025, two papers were accepted by AAAI 2026! Congrats to Yufeng, Taotao, and coauthors! 🎉
-<!-- - \[**Publications**\]: July. 6, 2025, one paper were accepted by ACM MM 2025! Congrats to Junyu and coauthors! 🎉 -->
-- \[**Publications**\]: May. 1, 2025, one paper was accepted by ICML 2025! Congrats to Honglin, and coauthors! 🎉
-<!-- - \[**Publications**\]: Apr. 29, 2025, one paper was accepted by IJCAI 2025! Congrats to Deyin, and coauthors! 🎉
+
+<!--
+- \[**Publications**\]: Jul. 6, 2025, one paper was accepted by ACM MM 2025! Congrats to Junyu and coauthors! 🎉
+-->
+
+- \[**Publications**\]: May 1, 2025, one paper was accepted by ICML 2025! Congrats to Honglin and coauthors! 🎉
+
+<!--
+- \[**Publications**\]: Apr. 29, 2025, one paper was accepted by IJCAI 2025! Congrats to Deyin and coauthors! 🎉
 - \[**Publications**\]: Apr. 5, 2025, one paper was accepted by Neural Networks! 🎉
-- \[**Publications**\]: Dec. 10, 2024, two paper were accepted by AAAI 2025! Congrats to Zhongwen (Master), and coauthors! 🎉
-- \[**Publications**\]: Nov. 5, 2024, one paper were accepted by Information Fusion! 🎉 -->
+- \[**Publications**\]: Dec. 10, 2024, two papers were accepted by AAAI 2025! Congrats to Zhongwen (Master) and coauthors! 🎉
+- \[**Publications**\]: Nov. 5, 2024, one paper was accepted by Information Fusion! 🎉
+-->
+
 - \[**Publications**\]: Aug. 18, 2024, one paper was accepted by IEEE Transactions on Multimedia (TMM)! 🎉
-<!-- - \[**Publications**\]: Jul. 16, 2024, two papers were accepted by ACM Multimedia (ACM MM 2024)! Congrates to Honglin (Master), Yinghui, and coauthors! 🎉
-- \[**Publications**\]: Apr. 18, 2024, one paper was accepted by IJCAI 2024! 🎉 -->
+
+<!--
+- \[**Publications**\]: Jul. 16, 2024, two papers were accepted by ACM Multimedia (ACM MM 2024)! Congrats to Honglin (Master), Yinghui, and coauthors! 🎉
+- \[**Publications**\]: Apr. 18, 2024, one paper was accepted by IJCAI 2024! 🎉
+-->
+
 - \[**Publications**\]: Mar. 1, 2024, one paper was accepted by CVPR 2024! Congrats to Linhan and coauthors! 🎉
-<!-- - \[**Publications**\]: Jul. 26, 2023, one paper was accepted by ACM Multimedia (ACM MM 2023)! 🎉
+
+<!--
+- \[**Publications**\]: Jul. 26, 2023, one paper was accepted by ACM Multimedia (ACM MM 2023)! 🎉
 - \[**Publications**\]: Jul. 19, 2023, one paper was accepted by Information Fusion! 🎉
 - \[**Publications**\]: Feb. 1, 2023, one paper was accepted by Pattern Recognition! 🎉
 - \[**Publications**\]: Jan. 9, 2023, one paper was accepted by IEEE Transactions on Computational Social Systems (TCSS)! 🎉
-- \[**Publications**\]: Dec. 24, 2022, two papers was accepted by ACM Multimedia (ACM MM 2022)! 🎉 -->
-- \[**Publications**\]: Dec. 15, 2022, one papers was accepted by IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)! 🎉
+- \[**Publications**\]: Dec. 24, 2022, two papers were accepted by ACM Multimedia (ACM MM 2022)! 🎉
+-->
+
+- \[**Publications**\]: Dec. 15, 2022, one paper was accepted by IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)! 🎉
 
 # 📝 Publications
 (# denotes the corresponding author)
